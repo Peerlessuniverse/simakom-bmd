@@ -1,0 +1,5 @@
+{
+  "name": "SIMAKOM – Smart Asset Scanner BMD",
+  "description": "An application for Diskominfo Jabar to manage Regional Property (BMD) by identifying items via photo/QR scan, generating asset codes, and referencing applicable regulations.",
+  "requestFramePermissions": []
+}
